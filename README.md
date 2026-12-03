@@ -9,7 +9,7 @@ My Idea is a Rock Crawler that costs you under $200 has a huge range and is most
 - Antenna: [915mhz pigtail](https://www.amazon.com/Antenna-Connector-Meshtastic-Extension-Cable%EF%BC%882/dp/B0CXD93NDY)
 - Suspension: 3d printed leaf spring and cheap [shock absorbers](https://www.amazon.com/Pothyes-Adjustable-SCX10-Capra-TRX4/dp/B0DMSTCYRW)
 - Wheels: [96mm rubber plastic wheels](https://www.amazon.com/HIRCQOO-10-Spoke-Plastic-Compatible-Off-Road/dp/B0BL3WDGJF)
-- Motor(s): [Motor, Injora](https://www.amazon.com/INJORA-RC-Motor-550-Brushed/dp/B08BFMLM69)
+- Motor(s): [Motor, Injora x2](https://www.amazon.com/INJORA-RC-Motor-550-Brushed/dp/B08BFMLM69)
 - Servo(for steering): [20kg servo](https://www.amazon.com/Miuzei-Torque-Digital-Waterproof-Control/dp/B07HNTKSZT)
 - Filament: PLA, PETG, PLA+ or ABS(reccomended, more expensive/kg)
 
