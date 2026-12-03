@@ -2,7 +2,7 @@
 Rock Crawler under $200 mostly 3d printed
 
 ---
-My Idea is a Rock Crawler that costs you under $100 has a huge range and is mostly 3d printed to be able to be available to more people.
+My Idea is a Rock Crawler that costs you under $200 has a huge range and is mostly 3d printed to be able to be available to more people.
 
 - Controller and Mainboard: [ESP32 S3](https://www.amazon.com/DORHEA-Development-Bluetooth-ESP32-S3-DevKit-ESP32-S3-WROOM/dp/B0CKXJKQ1F)
 - LoRa Radio: [Radio x2](https://www.amazon.com/EBYTE-E22-900T22D-Transceiver-Transmitter-Consumption/dp/B07RLQ9LTF)
